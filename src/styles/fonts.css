@@ -1,0 +1,41 @@
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/Satoshi_Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/Satoshi_Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Satoshi";
+  src: url("/fonts/Satoshi_Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/CormorantGaramond_Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --font-site-sans: "Satoshi", Arial, sans-serif;
+  --font-site-serif: "Cormorant Garamond", "Times New Roman", serif;
+  --sans: var(--font-site-sans);
+  --serif: var(--font-site-serif);
+  --font-body: var(--sans);
+  --font-serif: var(--serif);
+  --font-mono: var(--sans);
+}
